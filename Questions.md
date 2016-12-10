@@ -1,1 +1,1 @@
-[cctest](cctest)
+[cctest](questions-cctest)
